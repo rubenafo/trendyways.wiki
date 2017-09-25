@@ -1,8 +1,8 @@
 ## Averages ##
 
 All average functions take as first parameter the list of values in _ohlc_ format (open, high, low, close).    
-The last parameter indicates the target attribute, e.g. the Moving Average uses by default the close value, but other can be provided.
-The returned list is a copy of the original input plus the average values.
+* The last parameter indicates the target attribute, e.g. the Moving Average uses by default the close value, but other can be provided.   
+* The returned list is a copy of the original input plus the average values.
 
 ### MA (Moving Average) ###
     var maList = ma ({h:34.4}, {h:35.4}, ..., {h:40.3});    
