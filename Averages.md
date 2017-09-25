@@ -10,7 +10,11 @@ The returned list is a copy of the original input plus the average values.
     {c:34.4}, {c:35.4}, ... {c:40.3, ma:40}
 
 ### EMA (Exponential Moving Average) ###
-    var emaList = ema ({c:34.4}, {c:35.4}, ..., {c:40.3}
+    var emaList = ema ({c:34.4}, {c:35.4}, ..., {c:40.3});
     console.log(emaList, 4);
     {c:34.4}, {c:35.4}, ... {c:40.3, ema:44}
+
 ### WMA (Weighted Moving Average) ###
+    var wmaList = wma ({c:34.4}, {c:35.4}, ..., {c:40.3});
+    console.log(wmaList, 4);
+    {c:34.4}, {c:35.4}, ... {c:40.3, wma:32.2}
