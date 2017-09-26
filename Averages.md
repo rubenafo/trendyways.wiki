@@ -20,6 +20,7 @@ Appends the _ema_ attribute.
 
 ### WMA (Weighted Moving Average) ###
 Appends the _wma_ attribute.
+
     var wmaList = wma ({c:34.4}, {c:35.4}, ..., {c:40.3});
     console.log(wmaList, 4);
     {c:34.4}, {c:35.4}, ... {c:40.3, wma:32.2}
