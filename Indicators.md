@@ -34,5 +34,15 @@ Returns the input list enriched with the _mom_ attribute.
        { c: 192.62, mom: 0.30000000000001137 }, { c: 192.5, mom: -0.37999999999999545 } ]
 
 ## Rate of Change (ROC) ##
+Takes as input a list of _closing_ values.
+Returns the input list with the new _roc_ values appended.
+
+    var values = [{c:196.35},{c:195.27},{c:193.99},{c:193.14},
+                  {c:192.87},{c:192.32},{c:192.88},{c:194.45}, {c:192.62}, {c:192.50}];
+    var rocValues = roc (values, 1); // window size = 1
+    console.log(rocValues);  
+    [..., { c: 192.62, roc: 0.0015599001663894102 },
+          { c: 192.5, roc: -0.0019701368726669196 } ]
+
 ## RSI ##
 ## ATR ## 
