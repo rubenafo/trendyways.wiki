@@ -34,7 +34,7 @@ Returns the input list enriched with the _mom_ attribute.
        { c: 192.62, mom: 0.30000000000001137 }, { c: 192.5, mom: -0.37999999999999545 } ]
 
 ## Rate of Change (ROC) ##
-Takes as input a list of _closing_ values.
+Takes as input a list of _closing_ values.   
 Returns the input list with the new _roc_ values appended.
 
     var values = [{c:196.35},{c:195.27},{c:193.99},{c:193.14},
@@ -45,4 +45,22 @@ Returns the input list with the new _roc_ values appended.
           { c: 192.5, roc: -0.0019701368726669196 } ]
 
 ## RSI ##
+Takes as input a list of _closing_ values.   
+Returns the input list enriched with the _rsi_ attribute
+
+    var values = [..., {c:44.18}, {c:44.22}, {c:44.57},{c:43.42}, {c:42.66},
+                       {c:43.13}];
+    var rsiValues = rsi (values, 14); // window size = 14
+    console.log(rsiValues);
+    [..., {c: 42.66, rsi: 33.09048257272339 },
+          {c: 43.13, rsi: 37.788771982057824 } ]
+
 ## ATR ## 
+Returns the input list enriched with the _atr_ attribute
+
+    var values = [..., {h:49.88, l:49.43, c:49.75}, {h:50.19, l:49.73, c:50.03},
+                       {h:50.36, l:49.26, c:50.31}, {h:50.57, l:50.09, c:50.52}]
+    var atrValues = atr(values);
+    console.log(atrValues);
+    [..., { h: 50.57, l: 50.09, c: 50.52,
+            at: { tr: 0.4799999999999969, atr: 0.5851749271137028 } } ];
