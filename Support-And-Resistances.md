@@ -1,6 +1,6 @@
 ## Floor pivot levels ##
 Input: list of _ohlc_ values   
-Returns: the input list with a new attribute _floor_ containing _r3_,_r2_,_r1_ resistances, _pl_ pivot level and _s1_,_s2_,_s3_ support values.
+Returns the input list with a new attribute _floor_ containing _r3_,_r2_,_r1_ resistances, _pl_ pivot level and _s1_,_s2_,_s3_ support values.
    
     var points = [{c:15, h:18, l:5}]
     var floorValues = floorPivots (points); 
@@ -15,8 +15,19 @@ Returns: the input list with a new attribute _floor_ containing _r3_,_r2_,_r1_ r
        s2: -0.3333333333333339,
        s3: -5.666666666666668 } } ]
 
-
 ## Tom Demarks low and high ##
+Input: list of _ohlc_ values
+Returns the input list with a new attribute _tom_ containing predicted _l_ low values and _h_ high values.
+
+     var points = [{h:10, l:5, o:6, c:7}, {h:15, l:8, o:10, c:11}, 
+                   {h:25, l:10, o:17, c:12}];
+     var tomValues = tomDemarksPoints (points);
+     console.log(tomValues);
+     [ { h: 10, l: 5, o: 6, c: 7, tom: { l: 6, h: 11 } },
+       { h: 15, l: 8, o: 10, c: 11, tom: { l: 9.5, h: 16.5 } },
+       { h: 25, l: 10, o: 17, c: 12, tom: { l: 3.5, h: 18.5 } } ]
+
+
 ## Woddies points ##
 ## Camarilla points ##
 ## Fibonacci retracements ##
