@@ -27,7 +27,16 @@ Returns the input list with a new attribute _tom_ containing predicted _l_ low v
        { h: 15, l: 8, o: 10, c: 11, tom: { l: 9.5, h: 16.5 } },
        { h: 25, l: 10, o: 17, c: 12, tom: { l: 3.5, h: 18.5 } } ]
 
-
 ## Woddies points ##
+Input: list of _ohlc_ values.   
+Returns the input with a new attribute _wood_ containing _r1_,_r2_ resistances and _s1_,_s2_ support levels.  
+
+    var points = [{h:10, l:5, c:7},  {h:15, l:8, c:11},
+                  {h:25, l:10, c:12},{h:10, l:8, c:9}];
+    var woodiesValues = woodiesPoints (points);
+    console.log(woodiesValues);
+    { h: 10, l: 8, c: 9,
+      wood: { pivot: 9, r1: 10, s1: 8, s2: 7, r2: 11 } } ]
+
 ## Camarilla points ##
 ## Fibonacci retracements ##
