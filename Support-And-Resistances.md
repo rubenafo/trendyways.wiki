@@ -16,7 +16,7 @@ Returns the input list with a new attribute _floor_ containing _r3_,_r2_,_r1_ re
        s3: -5.666666666666668 } } ]
 
 ## Tom Demarks low and high ##
-Input: list of _ohlc_ values
+Input: list of _ohlc_ values.   
 Returns the input list with a new attribute _tom_ containing predicted _l_ low values and _h_ high values.
 
      var points = [{h:10, l:5, o:6, c:7}, {h:15, l:8, o:10, c:11}, 
