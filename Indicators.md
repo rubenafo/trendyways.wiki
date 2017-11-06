@@ -66,7 +66,7 @@ Returns the input list enriched with the _atr_ attribute
             at: { tr: 0.4799999999999969, atr: 0.5851749271137028 } } ];
 
 ## ADX ##
-Returns the ADX values and -DI +DI indicators (dmn and dmp respectively).
+Returns the ADX values and -DI +DI indicators (dmn and dmp respectively).   
 Notice that the first ADX value appears in the 29th result.
 
     var values = [...,{h:30.20,l:29.41,c:29.87},{h:30.28,l:29.32,c:30.24}...];
