@@ -64,3 +64,15 @@ Returns the input list enriched with the _atr_ attribute
     console.log(atrValues);
     [..., { h: 50.57, l: 50.09, c: 50.52,
             at: { tr: 0.4799999999999969, atr: 0.5851749271137028 } } ];
+
+## ADX ##
+Returns the ADX values and -DI +DI indicators (dmn and dmp respectively).
+Notice that the first ADX value appears in the 29th result.
+
+    var values = [...,{h:30.20,l:29.41,c:29.87},{h:30.28,l:29.32,c:30.24}...];
+    var adxValues = adx(values);
+    console.log(adxValues);
+    [..., 
+        {dmp: 0, dmn: 0.18, tr: 0.69, tr14: 13.85, dmp14: 3.63,
+        dmn14: 2.9, di14p: 26.22, di14n: 20.92, diff: 5.3, sum: 47.13, dx: 11.26, adx: 21.59},
+    ...];
