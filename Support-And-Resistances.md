@@ -39,4 +39,30 @@ Returns the input with a new attribute _wood_ containing _r1_,_r2_ resistances a
       wood: { pivot: 9, r1: 10, s1: 8, s2: 7, r2: 11 } } ]
 
 ## Camarilla points ##
+TODO
+
 ## Fibonacci retracements ##
+Input: list of _ohlc_ values.   
+Returns an array containing 5 arrays for retracements of 100%, 61.8%, 50%, 38.2%, 23.6% and 0%.   
+The second parameter defines whether the retracements should be resistances ("UPTREND") or 
+supports ("DOWNTREND").   
+
+    var points = [{h:10, l:5}, {h:12, l:8}, {h:9, l:7}, {h:15, l:6}, {h:16, l:9}];
+    var resists = fibonacciRetrs (points, 'UPTREND');
+    console.log(resists);   
+    ...
+    [[10, 8.09, 7.5, 6.91, 6.18, 5],
+    [12, 10.47, 10, 9.53, 8.94, 8],
+    [9, 8.24, 8, 7.76, 7.47, 7],
+    [15, 11.56, 10.50, 9.44, 8.12, 6],
+    [16, 13.33, 12.50, 11.67, 10.65, 9]];
+
+    var supports = fibonacciRetrs(points, "DOWNTREND");   
+    console.log(supports);
+    ...
+    [[5, 6.91, 7.5, 8.09, 8.82, 10],
+    [6, 7.15, 7.5, 7.85, 8.29, 9],
+    [3, 3.76, 4, 4.24, 4.53, 5],
+    [6, 6.38, 6.5, 6.62, 6.76, 7],
+    [1, 1.38, 1.5, 1.62, 1.76, 2]];
+ 
